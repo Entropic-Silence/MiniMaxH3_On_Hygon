@@ -33,3 +33,5 @@ python3 fl2va/source/repack.py "$work/modules.zip"
 ```
 
 所有输入、入口、运行文件的 SHA-256 见 [runtime-lock.json](fl2va/runtime-lock.json)。启动时逐项验证后才加载模型。模型权重由运行环境提供。
+
+[源码版本表](fl2va/components.json)列出 InfiniCore、InfiniLM、NineToothed、InfiniRT、InfiniOps、InfiniCCL、H3Attention 和 Diffusers 的公开仓库、分支及完整提交号。
