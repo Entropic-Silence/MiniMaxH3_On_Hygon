@@ -1,0 +1,47 @@
+{
+  "account": "ljy060802",
+  "job": "2cd82fea8dbf4d33b0d1adf07f5c21c5",
+  "job_url": "https://tools.infinitensor.com/compute/scheduler/#/jobs/2cd82fea8dbf4d33b0d1adf07f5c21c5",
+  "review_sha256": "0fd88ce3b720ac0f3bb0ece129c84bceeb3bddae53ea4deaf14a11565d9be037",
+  "parent_receipt_sha256": "7518f8de5abec5068f34236e984e3084d6dc159a673a63969ca98d3da70c8f99",
+  "tested_configuration": "baseline",
+  "source_manifest": "release-history/r2/single-entry-manifest.json",
+  "source_manifest_sha256": "464280ee293aec6b96ae5ed897644765a7cfe244e45f771c0359180dcba0dc11",
+  "runs": {
+    "native": {
+      "generation_seconds": 63.804,
+      "end_to_end_seconds": 146.095,
+      "width": 768,
+      "height": 928,
+      "frames": 124,
+      "fps": "24",
+      "video_duration_seconds": 5.166666666666667,
+      "audio_streams": 1,
+      "mp4_sha256": "e575a4b322db55ab8e35e002132ec6930b77997d9fb6eff466572a8732774117",
+      "conservative_memory_profile": false
+    },
+    "reference": {
+      "generation_seconds": 563.456,
+      "end_to_end_seconds": 611.649,
+      "width": 768,
+      "height": 928,
+      "frames": 124,
+      "fps": "24",
+      "video_duration_seconds": 5.166666666666667,
+      "audio_streams": 1,
+      "mp4_sha256": "674141adf2ae967ba300a9350a2d34745c3ee4102c271aafbff308c92229a726",
+      "legacy_memory_fraction": 0.4
+    }
+  },
+  "ssim_percent": 96.6190752936929,
+  "same_job_speedup": {
+    "generation.pipeline_total": 8.831045075543853,
+    "total.end_to_end": 4.186652520620145
+  },
+  "entry": "duibudui_final_r2.py",
+  "entry_sha256": "2b77fee387e6b6f7dc923831c11b3389245b08f8da9a60037b36e04a937eb7e6",
+  "config_version": 6,
+  "snapshot_sha256": "49b2fa78cbed962bdc350030c298856724584b8a85b9216b7a09dbd89b472438",
+  "selected_arguments": [],
+  "verified_selected_configuration": true
+}
