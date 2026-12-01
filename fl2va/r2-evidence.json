@@ -1,0 +1,47 @@
+{
+  "account": "Entropic",
+  "job": "4cd052234a444bc2803e1014edad2023",
+  "job_url": "https://tools.infinitensor.com/compute/scheduler/#/jobs/4cd052234a444bc2803e1014edad2023",
+  "review_sha256": "3fbd1e56f0344e129fc06cb389bd0a98cac7a697bc4148029a40b2a19647571d",
+  "parent_receipt_sha256": "4c4f2186b83edd6f8958fd527f040ffff0f7343dce46cd587226e7615e3beb70",
+  "tested_configuration": "baseline",
+  "source_manifest": "release-history/r2/single-entry-manifest.json",
+  "source_manifest_sha256": "464280ee293aec6b96ae5ed897644765a7cfe244e45f771c0359180dcba0dc11",
+  "runs": {
+    "native": {
+      "generation_seconds": 64.228,
+      "end_to_end_seconds": 153.01,
+      "width": 768,
+      "height": 928,
+      "frames": 124,
+      "fps": "24",
+      "video_duration_seconds": 5.166666666666667,
+      "audio_streams": 1,
+      "mp4_sha256": "db4bfbe044da9cd437e9194407de46d90e7054fa24a5bb8725debbe6c71b18f0",
+      "conservative_memory_profile": false
+    },
+    "reference": {
+      "generation_seconds": 567.435,
+      "end_to_end_seconds": 625.454,
+      "width": 768,
+      "height": 928,
+      "frames": 124,
+      "fps": "24",
+      "video_duration_seconds": 5.166666666666667,
+      "audio_streams": 1,
+      "mp4_sha256": "7e663de6343f6e16949e6bee95fac080759df763110379686b7e41e228226e94",
+      "legacy_memory_fraction": 0.4
+    }
+  },
+  "ssim_percent": 98.14986584997686,
+  "same_job_speedup": {
+    "generation.pipeline_total": 8.834698262440057,
+    "total.end_to_end": 4.087667472714202
+  },
+  "entry": "hygon_final_r2.py",
+  "entry_sha256": "f83f5d97e00b15dc0c83ce20b060e2d05bb0ba7b8639985dd52b4cec952f7f04",
+  "config_version": 4,
+  "snapshot_sha256": "e53d61e66f40b3929e5b150bd22bc3a35dcc1382fbd1c15c884560c69ccb1b16",
+  "selected_arguments": [],
+  "verified_selected_configuration": true
+}

@@ -6,3 +6,5 @@ implementation/InfiniCore/** -text
 implementation/InfiniLM/** -text
 implementation/ninetoothed/** -text
 implementation/third_party/diffusers/** -text
+
+fl2va/** -text

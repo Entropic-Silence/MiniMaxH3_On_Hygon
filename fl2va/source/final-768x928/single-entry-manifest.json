@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "ba34a095c732178027bf0650b45534afc87c704c0b587078eb9b100387bdac86",
+  "embedded": {
+    "run_final_profile.py": "d289114e4424b3b99c0f04d5ede0ac7a3db4cd5e0459c90db13185044f431200",
+    "install_final_shape.py": "18e5b136a41b7feaa66cdd4997b9e97e98ec1280cabea4a32f2a75acbebe9f64",
+    "libh3_final_qkv.so": "9fb056c250052ee9271e1d9df70e3fe0a1081daea0ad97260b7f9c464da15f10",
+    "final_visual_norm.py": "e8fe76451ffb3a399c2a586065bf70c1618b297dee38715f35f2fc19dd609984",
+    "libh3_final_norm.so": "edad275bd866b417e30f336c081f5db4d460ebfa098bb9a918129c7b6eea0ce5"
+  },
+  "teams": {
+    "Entropic": {
+      "path": "h3-final-768x928/hygon_final_r2.py",
+      "bytes": 46861,
+      "sha256": "f83f5d97e00b15dc0c83ce20b060e2d05bb0ba7b8639985dd52b4cec952f7f04"
+    },
+    "ljy060802": {
+      "path": "duibudui-final-768x928/duibudui_final_r2.py",
+      "bytes": 46863,
+      "sha256": "2b77fee387e6b6f7dc923831c11b3389245b08f8da9a60037b36e04a937eb7e6"
+    }
+  }
+}
