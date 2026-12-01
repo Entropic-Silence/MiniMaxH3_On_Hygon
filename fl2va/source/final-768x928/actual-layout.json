@@ -1,0 +1,79 @@
+{
+  "mode": "CPU preprocessing and sequence packing; no Qwen weights, DiT inference, or GPU execution",
+  "checkpoint_revision": "42ed227ee7df40d41602854ae760620d6eb651fe",
+  "metadata_sha256": {
+    "modular_model_index.json": "a2b6a210e482ffb78e613b553f570c44e101afce6741bd4ed91429d0559af031",
+    "processor/chat_template.json": "5c72a170d2a4a1a3bc5adad2e689ae28138a9700e5b8c96c0266331e86c0acce",
+    "processor/merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "processor/preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+    "processor/tokenizer.json": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+    "processor/tokenizer_config.json": "a07e942ac874baa13758de8d1fbdb186683cc03416b5589e1b6671c6b3057c68",
+    "processor/video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+    "processor/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "text_encoder/config.json": "d2dd0c60d01b9e195d9447c52da61c7302d28828524914c044d9c6e1b81d0427",
+    "tokenizer/merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "tokenizer/tokenizer.json": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+    "tokenizer/tokenizer_config.json": "a07e942ac874baa13758de8d1fbdb186683cc03416b5589e1b6671c6b3057c68",
+    "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "transformer/config.json": "74c11bff524336576096993cbfcdcdc2ef4fa2fa4409df693bdcbc6c666282ae",
+    "vae/config.json": "78f67deec3d63aae807f2bfe7154bc1e26f6372cb20b63265fcbae1b62bb5745"
+  },
+  "profile_sha256": "349864d5f7352f10f215dc6f4c91bc296c8776be7ea6034118701b84d039788e",
+  "image_sha256": "c053d4ac8eeb7cf2e96c775b6d073a4f51e5bc64af6a8946be664c876c277427",
+  "torch": "2.9.0+cpu",
+  "transformers": "5.5.4",
+  "processor": "Qwen3VLProcessor",
+  "image_processor": "Qwen2VLImageProcessor",
+  "tokenizer": "Qwen2Tokenizer",
+  "prompt": "A dog falls asleep",
+  "source_pixels_wh": [
+    627,
+    756
+  ],
+  "conditioning_pixels_wh": [
+    768,
+    928
+  ],
+  "video_frames": 124,
+  "latent_thw": [
+    37,
+    58,
+    48
+  ],
+  "image_grid_thw": [
+    [
+      1,
+      58,
+      48
+    ]
+  ],
+  "merge_size": 2,
+  "vision_tokens": 696,
+  "vision_boundary_tokens": 2,
+  "label_ids": [
+    21604,
+    3826,
+    220,
+    16,
+    26818,
+    220
+  ],
+  "prompt_ids": [
+    32,
+    5562,
+    17066,
+    32073
+  ],
+  "text_conditioner_rows": 708,
+  "text_model_hidden_size": 5120,
+  "fixed_hidden_layer": 50,
+  "keyframe_rows": 696,
+  "generated_video_rows": 25752,
+  "audio_rows": 414,
+  "sequence_rows": 27570,
+  "sequence_parallel_ranks": 8,
+  "rows_per_rank": 3447,
+  "padding_rows": 6,
+  "global_attention_q_rows": 27576,
+  "global_attention_kv_rows": 27570
+}
